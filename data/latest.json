@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "collected_at": "2026-12-06T06:24:55.512062+09:00",
+  "collected_at": "2026-12-06T11:33:59.586501+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,5 +28,72 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-06",
+      "agency": "국토교통부",
+      "title": "8일 광역교통 기본·시행계획 공청회 개최",
+      "summary": "'국가 균형성장을 선도하는 초광역 교통체계 실현' 등 2040년 비전 제시",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792438",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": ""
+    },
+    {
+      "date": "2026-12-06",
+      "agency": "국토교통부",
+      "title": "국민 아이디어로 더 안전한 건설현장 만든다",
+      "summary": "건설 추락사고 예방 콘텐츠 공모전 수상작 16점 선정… 4일 시상식 개최",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792439",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": ""
+    },
+    {
+      "date": "2026-12-06",
+      "agency": "외교부",
+      "title": "협력으로 열어가는 북극의 미래, '2026 북극협력주간' 부산에서 개최",
+      "summary": "외교부는 해양수산부와 함께 12월 7일(월)부터 9일(수)까지 부산항국제전시컨벤션센터(BPEX)에서 '2026 북극협력주간 (Arctic Partnership Week)'을 개최한다고 밝혔다.  북극협력주간은 북극 관련 국제 협력을 확대하기 위해 2016년부터 개최되어 온 비북극권 유일의 북극 관련 종합 포럼이다. 11회째를 맞는 이번 북극협력주간은 '협력의 공간, 북극의 미래(Space for Cooperation, Future for the Arctic)'라는 주제로 정책, 과학 연구, 산업 등 다양한 분야에 대해 논의가 이뤄질",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792440",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": ""
+    },
+    {
+      "date": "2026-12-06",
+      "agency": "해양수산부",
+      "title": "협력으로 열어가는 북극의 미래, '2026 북극협력주간' 부산에서 개최",
+      "summary": "12.7.~12.9, 부산항국제전시컨벤션센터, '협력의 공간, 북극의 미래'라는 주제로\n2016년부터 개최되어 온 비북극권 유일의 북극 관련 종합포럼    해양수산부(장관 황종우)는 외교부(장관 조현)와 함께 12월 7일(월)부터 9일(수)까지 부산항국제전시컨벤션센터(BPEX)에서 '2026 북극협력주간 (Arctic Partnership Week)'을 개최한다고 밝혔다.  북극협력주간은 북극 관련 국제 협력을 확대하기 위해 2016년부터 개최되어 온 비북극권 유일의 북극 관련 종합 포럼이다. 11회째를 맞는 이번 북극협력주간은 '",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792437",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": ""
+    },
+    {
+      "date": "2026-12-06",
+      "agency": "교육부",
+      "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792436",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": ""
+    },
+    {
+      "date": "2026-12-06",
+      "agency": "교육부",
+      "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792435",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": ""
+    }
+  ]
 }
